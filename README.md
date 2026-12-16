@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- TOP WAVE - NAME MOVED UP A LITTLE SO IT'S NOT HIDDEN -->
+<!-- TOP WAVE - EXACT COLOUR FROM YOUR SCREENSHOT - PURPLE TO DARK BLUE -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=220&section=header&text=STEPHEN%20GITHAIGA%20MURIU&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=HR%20%7C%20Developer%20%7C%20Data%20Enthusiast&descAlignY=52&descAlign=50" width="100%"/>
 
-<!-- HI THERE - FIXED: HEIGHT 100 -> 150, WIDTH 700 -> 800, FONT 22 -> 20 SO NOTHING IS HIDDEN -->
+<!-- HI THERE - SAME BLUE AS BEFORE -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=150&lines=Hi+there+%F0%9F%91%8B+I'm+Stephen+Githaiga+Muriu;AI+%7C+Web+Development+%7C+Data+Science;Trained+at+IYF+%E2%9C%A8;Building+cool+stuff+with+code" alt="Hi There" /></a>
 
 <a href="https://github.com/Stephen-Dev254"><img src="https://img.shields.io/github/followers/Stephen-Dev254?label=Follow&style=social" /></a>
@@ -45,7 +45,7 @@ A tool that analyzes sales and generates daily and weekly reports for small busi
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 <br>
 <br>
-<a href="https://github.com/Stephen-Dev254/🔗_View_Project_on_GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/Stephen-Dev254/retail-analyzer"><img src="https://img.shields.io/badge/🔗_View_Project_on_GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white" /></a>
 <br>
 <br>
 <br>
@@ -133,10 +133,10 @@ A tool that analyzes sales and generates daily and weekly reports for small busi
 <br>
 <br>
 
-<!-- BOTTOM WAVE - USERNAME IN THE MIDDLE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=220&section=footer&text=Stephen-Dev254&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=68" width="100%"/>
+<!-- BOTTOM WAVE - SAME PURPLE TO DARK BLUE AS TOP - USERNAME IN THE MIDDLE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=220&section=footer&text=Stephen-Dev254&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=68" width="100%"/>
 
-<!-- BOTTOM TYPING - FIXED HEIGHT SO NOTHING IS HIDDEN -->
+<!-- BOTTOM TYPING - SAME PINK AS BEFORE -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&repeat=true&width=700&height=50&lines=Follow+Me+For+More+Projects;Thanks+For+Visiting+%F0%9F%91%8B;See+You+Again+%E2%9C%A8" alt="Thanks" /></a>
 
 </div>
