@@ -1,10 +1,13 @@
 <div align="center">
 
-<!-- TOP WAVE - YOUR NAME - DIFFERENT COLOURS -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,10,12,20,24&height=220&section=header&text=STEPHEN%20GITHAIGA%20MURIU&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20%7C%20Developer%20%7C%20Data%20Enthusiast&descAlignY=55&descAlign=50" width="100%"/>
+<!-- TOP WAVE - BACKGROUND ONLY - BLUE TO PURPLE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2,6,10&height=200&section=header&animation=twinkling" width="100%"/>
 
-<!-- TYPING - REWRITES, DELETES, CHANGES COLOUR, REPEATS FOREVER -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=FF6B6B&center=true&vCenter=true&multiline=true&repeat=true&random=false&width=650&height=100&lines=Hi+there+%F0%9F%91%8B+I'm+Stephen+Githaiga+Muriu;AI+%7C+Web+Development+%7C+Data+Science;Trained+at+IYF+%E2%9C%A8;Building+cool+stuff+with+code" alt="Typing SVG" /></a>
+<!-- YOUR NAME INSIDE THE WAVE EFFECT - TYPES, DELETES, REWRITES, CHANGES COLOUR -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=32&duration=2500&pause=700&color=F70000;FF8C00;FFD700;00C853;2962FF;AA00FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=STEPHEN+GITHAIGA+MURIU;STEPHEN+GITHAIGA+MURIU;STEPHEN+GITHAIGA+MURIU;STEPHEN+GITHAIGA+MURIU;STEPHEN+GITHAIGA+MURIU;STEPHEN+GITHAIGA+MURIU" alt="Name Typing" /></a>
+
+<!-- HI THERE - EACH LINE DIFFERENT COLOUR - REWRITES FOREVER -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=FF0000;FF8C00;FFD700;00C853;00C9FF;AA00FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=110&lines=Hi+there+%F0%9F%91%8B+I'm+Stephen+Githaiga+Muriu;HR+%7C+Developer+%7C+Data+Enthusiast;AI+%7C+Web+Development+%7C+Data+Science;Trained+at+IYF+%E2%9C%A8;Building+cool+stuff+with+code;Let's+build+together+%F0%9F%9A%80" alt="Hi Typing" /></a>
 
 <a href="https://github.com/Stephen-Dev254"><img src="https://img.shields.io/github/followers/Stephen-Dev254?label=Follow&style=social" /></a>
 <img src="https://komarev.com/ghpvc/?username=Stephen-Dev254&label=Profile%20views&color=ff6b6b&style=flat" />
@@ -27,6 +30,8 @@
 
 ### 🛒 Retail Sales Analyzer & POS
 A tool that analyzes sales and generates daily and weekly reports.
+
+🔗 **[View Project →](https://github.com/Stephen-Dev254/retail-analyzer)**
 
 ---
 
@@ -100,10 +105,12 @@ A tool that analyzes sales and generates daily and weekly reports.
 
 **Thanks for visiting! ⭐ Star my repos if you like them!**
 
-<!-- BOTTOM WAVE - YOUR GITHUB USERNAME - DIFFERENT COLOURS -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,4,6&height=180&section=footer&text=Stephen-Dev254&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=40" width="100%"/>
+<!-- BOTTOM WAVE - BACKGROUND ONLY - GREEN TO BLUE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,4,5,6&height=180&section=footer&animation=twinkling" width="100%"/>
 
-<!-- BOTTOM TYPING - REWRITES, DELETES, REPEATS -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=00C9FF&center=true&vCenter=true&repeat=true&width=650&lines=Stephen-Dev254;Follow+Me+For+More+Projects;Thanks+For+Visiting+%F0%9F%91%8B" alt="Typing SVG" /></a>
+<!-- YOUR GITHUB USERNAME - TYPES, DELETES, REWRITES, CHANGES COLOUR -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=30&duration=2500&pause=700&color=FF0000;FF8C00;FFD700;00C853;2962FF;AA00FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Stephen-Dev254;Stephen-Dev254;Stephen-Dev254;Stephen-Dev254;Stephen-Dev254;Stephen-Dev254" alt="Username Typing" /></a>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=00C9FF;FF6B6B;FFD93D;6BCB77&center=true&vCenter=true&repeat=true&width=650&lines=Follow+Me+For+More+Projects;Thanks+For+Visiting+%F0%9F%91%8B;See+You+Again+%E2%9C%A8;Stephen-Dev254" alt="Bottom Typing" /></a>
 
 </div>
