@@ -11,142 +11,126 @@
 
 <br>
 <br>
-
-<h2>🙋‍♂️ About Me</h2>
-
-<table>
-<tr>
-<td align="center" width="20%">🎓<br><b>Currently Learning</b></td>
-<td align="center" width="20%">👀<br><b>Interests</b></td>
-<td align="center" width="20%">🤝<br><b>Collaboration</b></td>
-<td align="center" width="20%">🎓<br><b>Training</b></td>
-<td align="center" width="20%">⚡<br><b>Fun Fact</b></td>
-</tr>
-<tr>
-<td align="center">Human Resource Management at <b>JKUAT</b></td>
-<td align="center">AI, Web Development, and Data Science</td>
-<td align="center">Beginner-friendly open source projects</td>
-<td align="center">IYF - International Youth Fellowship</td>
-<td align="center">I love turning business ideas into real apps</td>
-</tr>
-</table>
-
 <br>
 
-<h2>🚀 Featured Project</h2>
+<b><font size="5">🙋‍♂️ About Me</font></b>
+<br>
+<br>
+🎓 Human Resource Management at <b>JKUAT</b>
+<br>
+👀 Interested in <b>AI, Web Development, and Data Science</b>
+<br>
+🤝 Looking to collaborate on <b>beginner-friendly open source projects</b>
+<br>
+🎓 Trained at <b>IYF - International Youth Fellowship</b>
+<br>
+⚡ I love turning business ideas into real apps
+<br>
+<br>
+<br>
 
-<div align="center">
-
-### 🛒 Retail Sales Analyzer & POS
+<b><font size="5">🚀 Featured Project</font></b>
+<br>
+<br>
+<b>🛒 Retail Sales Analyzer & POS</b>
+<br>
 A tool that analyzes sales and generates daily and weekly reports for small businesses.
-<br><br>
+<br>
+<br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<br><br>
-<a href="https://github.com/Stephen-Dev254/retail-analyzer"><img src="https://img.shields.io/badge/🔗_View_Project_on_GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-</div>
-
+<br>
+<br>
+<a href="https://github.com/Stephen-Dev254/🔗_View_Project_on_GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+<br>
+<br>
 <br>
 
-<h2>🛠️ Languages & Tools I Use</h2>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 🎨 Frontend
+<b><font size="5">🛠️ Languages & Tools I Use</font></b>
+<br>
+<br>
+<b>🎨 Frontend</b>
 <br>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-</td>
-<td align="center" width="33%">
-
-### 💻 Backend & Programming
+<br>
+<br>
+<b>💻 Backend & Programming</b>
 <br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-</td>
-<td align="center" width="33%">
-
-### 🧰 Tools & Skills
+<br>
+<br>
+<b>🧰 Tools & Skills</b>
 <br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<br>
 <img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=gnubash&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
+<br>
 <br>
 <img src="https://img.shields.io/badge/Machine_Learning-Fundamentals-FF6B6B?style=flat" />
 <img src="https://img.shields.io/badge/Digital_Marketing_&_SEO-FFD93D?style=flat" />
 <img src="https://img.shields.io/badge/Git_&_GitHub-00C853?style=flat" />
-
 <br>
 <br>
+<br>
 
-<h2>📚 Currently Learning</h2>
-
+<b><font size="5">📚 Currently Learning</font></b>
+<br>
+<br>
 ✨ <b>Git Mechanics:</b> Mastered semantic history log patterns (`Type: description`)
 <br>
 🤖 <b>Automation:</b> Building shell scripts (`.sh`) for rapid boilerplate scaffolding
 <br>
 🔍 <b>CLI Traversal:</b> Power-using `find` and `grep` pipelines to crawl codebases without a mouse
-
 <br>
-<br>
-
-<h2>📊 GitHub Stats</h2>
-
-[Stephen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Stephen-Dev254&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=00C9FF&icon_color=00C9FF)
-[Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Stephen-Dev254&layout=compact&theme=transparent&hide_border=true&title_color=00C9FF)
-
-[GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Stephen-Dev254&theme=transparent&hide_border=true&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF)
-
 <br>
 <br>
 
-<h2>🏆 GitHub Trophies</h2>
-
-[GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Stephen-Dev254&theme=radical&no-frame=true&no-bg=true&margin-w=4)
-
+<b><font size="5">📊 GitHub Stats</font></b>
 <br>
 <br>
+<img src="https://github-readme-stats.vercel.app/api?username=Stephen-Dev254&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=00C9FF&icon_color=00C9FF" />
+<br>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stephen-Dev254&layout=compact&theme=transparent&hide_border=true&title_color=00C9FF" />
+<br>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Stephen-Dev254&theme=transparent&hide_border=true&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" />
+<br>
+<br>
+<br>
 
-<h2>📫 Let's Connect</h2>
+<b><font size="5">🏆 GitHub Trophies</font></b>
+<br>
+<br>
+<img src="https://github-profile-trophy.vercel.app/?username=Stephen-Dev254&theme=radical&no-frame=true&no-bg=true&margin-w=4" />
+<br>
+<br>
+<br>
 
+<b><font size="5">📫 Let's Connect</font></b>
+<br>
+<br>
 <a href="mailto:stephengithaigamuriu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/steve-muriu"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://wa.me/254710744988"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 <a href="https://github.com/Stephen-Dev254"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
+<br>
 <br>
 <b>Email:</b> stephengithaigamuriu@gmail.com
+<br>
+<br>
+<br>
 
+<b><font size="4">Thanks for visiting! ⭐ Star my repos if you like them!</font></b>
 <br>
 <br>
 
-<h3>Thanks for visiting! ⭐ Star my repos if you like them!</h3>
-
-<!-- BOTTOM WAVE - USERNAME IN THE MIDDLE OF THE WAVE -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,4&height=220&section=footer&text=Stephen-Dev254&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=68" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&repeat=true&width=650&lines=Follow+Me+For+More+Projects;Thanks+For+Visiting+%F0%9F%91%8B;See+You+Again+%E2%9C%A8" alt="Thanks" /></a>
